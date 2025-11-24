@@ -9,7 +9,7 @@ COPY . /src
 
 WORKDIR /src
 
-RUN hugo --minify --enableGitInfo
+RUN hugo --minify
 
 # Copy the generated files to keep the image as small as possible.
 
