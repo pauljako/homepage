@@ -54,6 +54,11 @@ style = "github-dark"
   icon = "fa-brands fa-reddit fa-2x"
   weight = 4
   url = "https://reddit.com/user/7pauljako7"
+[[params.social]]
+  name = "Mastodon"
+  icon = "fa-brands fa-mastodon fa-2x"
+  weight = 5
+  url = "https://chaos.social/@pauljako"
 
 # Menu links
 [[menu.main]]
